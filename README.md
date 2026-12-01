@@ -76,6 +76,22 @@ Verified malicious SHA-256 hashes with recent public malware-delivery evidence a
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### AI Security
+
+[**OPEN AI SECURITY →**](https://github.com/CYBERMED1C/AI-Security)
+
+</td>
+<td width="50%" valign="top">
+
+### CISO Field Manual
+
+[**OPEN CISO FIELD MANUAL →**](https://github.com/CYBERMED1C/CISO-Field-Manual)
+
+</td>
+</tr>
 </table>
 
 ---
