@@ -83,12 +83,20 @@ Verified malicious SHA-256 hashes with recent public malware-delivery evidence a
 
 [**OPEN AI SECURITY →**](https://github.com/CYBERMED1C/AI-Security)
 
+Field notes and analyst prompts for using AI in the SOC and assessing AI systems. Topics include secret exposure monitoring, traffic anomaly analysis, and security control testing.
+
+`AI SECURITY` `SOC WORKFLOWS` `ANALYST PROMPTS` `AI PENTESTING`
+
 </td>
 <td width="50%" valign="top">
 
 ### CISO Field Manual
 
 [**OPEN CISO FIELD MANUAL →**](https://github.com/CYBERMED1C/CISO-Field-Manual)
+
+A checklist for building a cybersecurity program from scratch. Includes a 30/60/90-day roadmap, implementation guides, and a ransomware tabletop exercise.
+
+`SECURITY GOVERNANCE` `RISK MANAGEMENT` `90-DAY ROADMAP` `INCIDENT RESPONSE`
 
 </td>
 </tr>
